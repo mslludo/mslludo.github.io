@@ -1,12 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MSL Ludo | Official</title>
-<meta name="description" content="Welcome to MSL Ludo - Play, Compete and Enjoy!">
-
-<style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MSL Ludo | Official</title>
+<meta name="description" content="Welcome to MSL Ludo - Play, Compete and Enjoy!"><link rel="icon" type="image/png" href="file_00000000b13c8211bab4e1bedf93fe2e.png"><style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#080d1c;color:white;overflow-x:hidden}
@@ -18,8 +14,9 @@ align-items:center;background:#0d1530;
 border-bottom:1px solid #26375d;
 position:sticky;top:0;z-index:10
 }
-.logo{font-size:25px;font-weight:900;color:var(--gold)}
+.logo{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:900;color:var(--gold)}
 .logo span{color:white}
+.logo img{width:45px;height:45px;object-fit:contain;border-radius:10px}
 nav a{color:white;text-decoration:none;margin-left:18px;font-size:13px}
 
 .hero{
@@ -30,9 +27,11 @@ linear-gradient(140deg,#101d3d,#080d1c 75%)
 .game-icon{
 width:105px;height:105px;margin:0 auto 25px;
 border-radius:28px;background:linear-gradient(145deg,#ffdf65,#e99a00);
-display:grid;place-items:center;font-size:57px;
-box-shadow:0 0 45px #ffbd2d55
+display:grid;place-items:center;
+box-shadow:0 0 45px #ffbd2d55;
+overflow:hidden
 }
+.game-icon img{width:100%;height:100%;object-fit:contain}
 .hero h1{font-size:clamp(38px,8vw,65px);font-weight:900}
 .hero h1 span{color:var(--gold)}
 .hero p{
@@ -72,6 +71,12 @@ border:1px solid #2c416b;border-radius:18px
 .emoji{font-size:38px;margin-bottom:17px}
 .card h3{color:var(--gold);margin-bottom:12px}
 .card p{color:var(--muted);line-height:1.7;font-size:14px}
+.support-btn{
+display:inline-block;margin-top:18px;padding:12px 20px;
+border-radius:10px;color:white;text-decoration:none;font-weight:bold
+}
+.whatsapp{background:#168c50}
+.telegram{background:#168acb}
 
 footer{
 text-align:center;padding:30px 15px;background:#060a15;
@@ -83,28 +88,26 @@ footer strong{color:var(--gold)}
 @media(max-width:600px){
 header{padding:16px 5%}
 .logo{font-size:21px}
+.logo img{width:38px;height:38px}
 nav a{font-size:11px;margin-left:9px}
 .hero{min-height:520px;padding-top:75px}
 section{padding:50px 5%}
 .btn{padding:15px 22px;font-size:13px}
 }
-</style>
-</head>
-
-<body>
-
-<header>
-<div class="logo">🎲 MSL <span>LUDO</span></div>
+</style></head><body><header>
+<div class="logo">
+<img src="file_00000000b13c8211bab4e1bedf93fe2e.png" alt="MSL Ludo Logo">
+MSL <span>LUDO</span>
+</div>
 <nav>
 <a href="#home">Home</a>
 <a href="#download">Download</a>
+<a href="#support">Support</a>
 </nav>
-</header>
-
-<main>
-
-<div class="hero" id="home">
-<div class="game-icon">🎲</div>
+</header><main><div class="hero" id="home">
+<div class="game-icon">
+<img src="file_00000000b13c8211bab4e1bedf93fe2e.png" alt="MSL Ludo">
+</div>
 <h1>WELCOME TO <span>MSL LUDO</span></h1>
 <p>
 Experience the excitement of classic Ludo.
@@ -112,50 +115,41 @@ Challenge players, enjoy tournaments and experience
 the next level of mobile gaming.
 </p>
 <a href="#download" class="btn">⬇ DOWNLOAD APP</a>
-</div>
-
-<section class="download" id="download">
+</div><section class="download" id="download">
 <h2>READY TO PLAY?</h2>
 <p>
 Get the MSL Ludo Android app and start your gaming journey today.
-</p>
-<a href="#" class="btn" onclick="alert('Official APK download link will be available soon!');return false;">
+</p><a href="app-debug.apk" class="btn" download>
 📲 DOWNLOAD APK
-</a>
-<p style="font-size:12px;margin-top:18px">
+</a><p style="font-size:12px;margin-top:18px">
 Official Android application
 </p>
-</section>
-
-<section id="support">
+</section><section id="support">
 <div class="section-title">
 <h2>NEED HELP?</h2>
-<p>Our support channels will be available here.</p>
-</div>
-
-<div class="cards">
-<div class="card support-card">
+<p>Our support team is ready to help you.</p>
+</div><div class="cards"><div class="card support-card">
 <div class="emoji">💬</div>
 <h3>WhatsApp Support</h3>
 <p>Contact our support team through WhatsApp.</p>
-</div>
-
-<div class="card support-card">
+<a class="support-btn whatsapp"
+href="https://wa.me/8801635804544"
+target="_blank" rel="noopener">
+Contact on WhatsApp
+</a>
+</div><div class="card support-card">
 <div class="emoji">✈️</div>
 <h3>Telegram Support</h3>
 <p>Connect with MSL Ludo through Telegram.</p>
-</div>
-</div>
-</section>
-
-</main>
-
-<footer>
+<a class="support-btn telegram"
+href="https://t.me/Mslludu44"
+target="_blank" rel="noopener">
+Contact on Telegram
+</a>
+</div></div>
+</section></main><footer>
 <strong>🎲 MSL LUDO</strong>
 <p>Play • Compete • Enjoy</p>
 <p>© 2026 MSL Ludo. All Rights Reserved.</p>
-</footer>
-
-</body>
-  </html>
-  
+</footer></body>
+</html>
